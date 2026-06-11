@@ -6,10 +6,13 @@ app = Flask(__name__)
 def home():
     return render_template("index.html")
 
-@app.route("/concepts")
+@app.route("/templates/concepts")
 def concepts():
-    return render_template("concepts.html")
+    return render_template("concepts/concepts.html")
 
+@app.route("/templates/concepts/regression")
+def regression():
+    return render_template("concepts/regression.html")
 
 if __name__ == "__main__":
     app.run(debug=True)
